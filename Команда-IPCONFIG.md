@@ -68,4 +68,4 @@
 </tbody></table> 
 
 ## 3.Синтаксис
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.ionos.co.uk%2Fdigitalguide%2Fserver%2Fconfiguration%2Fipconfig%2F&psig=AOvVaw19ZRdQ8IE2Ai0MH77B39h_&ust=1715032346740000&source=images&cd=vfe&opi=89978449&ved=0CBAQjRxqFwoTCOjNycK_94UDFQAAAAAdAAAAABAI)
+![ipconfig](https://cyber-security.bg/wp-content/uploads/2020/08/windows-command-ipconfig.png)
