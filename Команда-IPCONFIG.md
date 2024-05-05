@@ -66,3 +66,6 @@
 </td></tr>
 
 </tbody></table> 
+
+## 3.Синтаксис
+![ipconfig](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.meridianoutpost.com%2Fresources%2Farticles%2Fcommand-line%2Fipconfig.php&psig=AOvVaw3lPw6ABpNnd84SjOueGlFn&ust=1715033469568000&source=images&cd=vfe&opi=89978449&ved=0CBAQjRxqFwoTCPiQtdrD94UDFQAAAAAdAAAAABAm)
