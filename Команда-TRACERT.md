@@ -119,13 +119,13 @@
 </table>`
 
 ## 3.Синтаксис
-### Windows tracert синтаксис
+* ###  Windows tracert синтаксис
 **tracert [-d] [-h maximum_hops] [-j host-list] [-w timeout] [-R] [-S srcaddr] [-4] [-6] target_name**
 
 ![tracert](https://cyber-security.bg/wp-content/uploads/2020/08/windows-command-tracert.png)
 
-### macOS traceroute синтаксис
+* ###  macOS traceroute синтаксис
 **traceroute [options] host [packetsize]**
 
-### Linux traceroute синтаксис
+* ###  Linux traceroute синтаксис
 **traceroute [options] host_Address [pathlength]**
