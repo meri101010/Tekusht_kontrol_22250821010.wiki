@@ -20,4 +20,4 @@
 * **Може да бъде бавна:** Поради допълнителната информация, която събира, pathping може да бъде по-бавна от обикновените команди за пинг или traceroute.
 
 ## 3.Синтаксис
-\
+![pathping](https://cyber-security.bg/wp-content/uploads/2020/08/windows-command-pathping.png)
