@@ -75,6 +75,7 @@
 </tr>
 </tbody>
 </table>
+
 ## 3. Синтаксис
 
 **netsh [-a AliasFile] [-c Context] [-r RemoteMachine] [-u [DomainName\]UserName] [-p Password | *] [Command | -f ScriptFile]**
