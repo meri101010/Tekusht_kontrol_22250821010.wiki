@@ -15,7 +15,7 @@
 
    *  Полезен инструмент за мрежови администратори: За администраторите на мрежи, getmac е полезен инструмент за бърза проверка на конфигурацията на мрежовите устройства и за идентифициране на потенциални проблеми.
 ## 3. Параметри
-<table>
+`<table>
 <thead>
 <tr>
 <th>Параметър</th>
@@ -53,8 +53,9 @@
 </tr>
 </tbody>
 </table>
+
 ## 4. Синтаксис
 
-**getmac[.exe][/s <computer> [/u <domain\<user> [/p <password>]]][/fo {table | list | csv}][/nh][/v]**
+getmac[.exe][/s <computer> [/u <domain\<user> [/p <password>]]][/fo {table | list | csv}][/nh][/v]
 
 ![getmac](https://cyber-security.bg/wp-content/uploads/2020/08/windows-command-getmac.png)
