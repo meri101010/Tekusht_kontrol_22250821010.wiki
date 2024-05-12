@@ -1,3 +1,5 @@
+# [Начало]
+
 # [Команда GETMAC](https://github.com/meri101010/Tekusht_kontrol_22250821010/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-GETMAC)
 
 # [Команда NSLOOKUP](https://github.com/meri101010/Tekusht_kontrol_22250821010/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-NSLOOKUP)
@@ -18,4 +20,4 @@
 
 # [Команда HOSTNAME](https://github.com/meri101010/Tekusht_kontrol_22250821010/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-HOSTNAME)
 
-#
+# [Източници](https://github.com/meri101010/Tekusht_kontrol_22250821010/wiki/%D0%98%D0%97%D0%A2%D0%9E%D0%A7%D0%9D%D0%98%D0%A6%D0%98)
