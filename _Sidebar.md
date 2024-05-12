@@ -1,4 +1,4 @@
-# [Начало]
+# [Начало](https://github.com/meri101010/Tekusht_kontrol_22250821010/wiki/%D0%9D%D0%B0%D1%87%D0%B0%D0%BB%D0%BE)
 
 # [Команда GETMAC](https://github.com/meri101010/Tekusht_kontrol_22250821010/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-GETMAC)
 
